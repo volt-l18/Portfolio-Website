@@ -6,7 +6,7 @@ import { ButtonPrimary } from "./Button";
 const Hero = () => {
   return (
     <section id="home" className="pt-28 lg:pt-36">
-      <div className="container items-center lg: gap-10">
+      <div className="container items-center lg:gap-10">
         <div>
           <div className="flex items-center gap-3 pb-4">
             <figure className="img-box w-9 h-9 rounded-lg">
@@ -25,7 +25,7 @@ const Hero = () => {
               Open for new Opportunities
             </div>
           </div>
-          <h2 className="headline-1 max-w-[15ch] sm:max-h-[20ch] lg:max-w-[15h] mt-5mb-8 lg:mb-10 ">
+          <h2 className="headline-1 max-w-[26ch] mt-5 mb-8 lg:mb-10">
             Skilled React Developer with experience in backend and automation
             technologies.
           </h2>

@@ -67,7 +67,7 @@ body {
 
 /* menu-btn */
 .menu-btn {
-    @apply w-10 h-10 grid place-items-center bg-zinc-50/10 rounded-xl ring-inset ring-1 ring-zinc-50/[0.02] backdrop-blur-2xl hover:bg-zinc-50/15 transition-[transform,backgound-color] active:scale-95;
+    @apply w-10 h-10 grid place-items-center bg-zinc-50/10 rounded-xl ring-inset ring-1 ring-zinc-50/[0.02] backdrop-blur-2xl hover:bg-zinc-50/15 transition-[transform,background-color] active:scale-95;
 }
 
 /* NavBar */
@@ -98,7 +98,7 @@ body {
     @apply text-[18px];
 }
 .btn:has(.material-symbols-rounded) {
-    apply: pr-3;
+    @apply pr-3;
 }
 .btn-primary {
     @apply h-11 bg-sky-400 text-zinc-950 hover:bg-sky-300 active:bg-sky-400;

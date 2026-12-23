@@ -8,7 +8,7 @@ const works = [
     imgSrc: "/images/project-7.gif",
     title: "llm-redteam-pipeline",
     tags: ["jinja2","pandas", "litellm", "google-generativeai", "Ollama"],
-    projectLink: "https://github.com/volt-l18/llm-redteam-pipeline.git",
+    projectLink: "https://github.com/volt-l18/llm-redteam-pipeline",
   },
   {
     imgSrc: "/images/project-2.png",
@@ -25,12 +25,12 @@ const works = [
   {
     imgSrc: "/images/project-5.gif",
     title: "Magic Match",
-    tags: ["React", "CSS5", "Game Development"],
+    tags: ["React", "CSS3", "Game Development"],
     projectLink: "https://memory-game-react-taupe.vercel.app/",
   },
   {
     imgSrc: "/images/project-4.gif",
-    title: "Space inveders",
+    title: "Space Invaders",
     tags: ["Pygame", "2D Simulation", "Game Development"],
     projectLink: "https://github.com/volt-l18/non_pixelized_space_inveders_OwO",
   },
